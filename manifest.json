@@ -1,0 +1,16 @@
+{
+  "name": "Garimalla Kiran Sai - Portfolio",
+  "short_name": "Kiran Sai",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f0e8",
+  "theme_color": "#f5f0e8",
+  "description": "Portfolio of Garimalla Kiran Sai — Full Stack Developer, Software Engineer & AI Engineer",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
